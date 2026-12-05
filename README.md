@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://n3mo.shop"><b>N3MO</b></a> •
+  <a href="https://n3mo.shop"><b>N3MO(DTU IIF)</b></a> •
   <a href="https://www.linkedin.com/in/raj-shekhar349/"><b>LinkedIn</b></a> •
   <a href="mailto:sraj4090ti@gmail.com"><b>Email</b></a>
 </p>
